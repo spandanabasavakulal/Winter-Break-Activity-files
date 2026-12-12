@@ -1,0 +1,5 @@
+Query,Threshold,Precision@5,Recall@5,F1@5,nDCG@5,Retrieved Count,Top 5 IDs,Semantic Enabled,Semantic Error
+soccer,0.1,0.0,0.0,0.0,0.0,10,"DOC_09721, DOC_09026, DOC_04326, DOC_06524, DOC_00943",True,
+soccer,0.12,0.0,0.0,0.0,0.0,10,"DOC_09721, DOC_09026, DOC_04326, DOC_06524, DOC_00943",True,
+soccer,0.15,0.0,0.0,0.0,0.0,10,"DOC_09721, DOC_09026, DOC_04326, DOC_06524, DOC_00943",True,
+soccer,0.2,0.0,0.0,0.0,0.0,10,"DOC_09721, DOC_09026, DOC_04326, DOC_06524, DOC_00943",True,
